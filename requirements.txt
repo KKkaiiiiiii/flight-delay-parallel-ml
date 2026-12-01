@@ -1,0 +1,9 @@
+pandas
+numpy
+dask[dataframe,distributed]
+pyarrow
+scikit-learn
+xgboost
+torch
+matplotlib
+jupyter
